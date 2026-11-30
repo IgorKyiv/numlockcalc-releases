@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>numlock-calc-pro</id>
+    <version>4.1.0</version>
+    <packageSourceUrl>https://github.com/IgorKyiv/numlockcalc-releases/tree/main/chocolatey</packageSourceUrl>
+    <owners>IgorKyiv</owners>
+    <title>NumLock Calc Pro</title>
+    <authors>Ihor Ponomarov</authors>
+    <projectUrl>https://numlockcalc.com/</projectUrl>
+    <iconUrl>https://numlockcalc.com/assets/img/icon.png</iconUrl>
+    <copyright>Copyright (c) 2026 Ihor Ponomarov</copyright>
+    <licenseUrl>https://numlockcalc.com/license</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://numlockcalc.com/support</docsUrl>
+    <releaseNotes>https://github.com/IgorKyiv/numlockcalc-releases/releases/tag/v4.1.0</releaseNotes>
+    <tags>calculator expression-calculator scientific-calculator unit-converter currency-converter percent numpad hotkey freemium</tags>
+    <summary>Expression calculator that pops up on the NumLock key, with percents, units, currencies and dates.</summary>
+    <description><![CDATA[NumLock Calc Pro is a fast expression calculator for Windows that opens with the NumLock key (or any hotkey) and closes just as fast. Type the whole expression the way you would write it, such as `(1200 - 15%) / 12`, `5 km in miles`, `2026-12-24 - today` or `100 EUR in CHF`, and see the result as you type.
+
+## Features
+- Whole expressions with brackets, operator precedence and 150+ functions (trigonometry, logarithms, statistics, finance, dates and times)
+- Percent arithmetic the way people think: `2400 + 15%`, `100 EUR - 5%`, VAT
+- Units and currencies: length, mass, speed, temperature, data, time; conversion with `in` or `to`
+- Dates: `today + 45 days`, days between dates, time arithmetic
+- Exact whole numbers (`2^100`, `50!` with every digit)
+- Hex, octal, binary and Roman numerals, bit operations, C / Pascal / Basic syntax
+- Calculation tape with sums, history, memory, variables and user functions
+- Skins and layouts, 46 interface languages
+
+## Editions
+The Free edition covers the classic calculator. Pro is a one-time purchase (14-day trial) and adds fractions with 28 significant digits, complex numbers, matrices, an equation solver, integrals and live currency rates.
+
+## Notes
+- Installs for the current user (no administrator rights needed) into `%LOCALAPPDATA%\Programs\NLCalcPro`.
+- Settings and the license key are kept in `%APPDATA%\NLCalcPro` on upgrade and uninstall.
+- Windows 10 1809 or later, 64-bit.
+]]></description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
