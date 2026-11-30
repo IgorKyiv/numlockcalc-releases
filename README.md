@@ -10,11 +10,12 @@ Get the latest version from **[Releases](https://github.com/IgorKyiv/numlockcalc
 
 | File | For |
 |---|---|
-| `NLCalcPro-win-x64.zip` | everyone — includes everything it needs, no extra installation |
-| `NLCalcPro-win-x64-dotnet.zip` | small download for PCs that already have the .NET 10 Desktop Runtime |
+| `NLCalcPro-Setup-win-x64.exe` | **everyone** — installer, no administrator rights needed, Start menu shortcut, uninstall from Windows Settings |
+| `NLCalcPro-win-x64.zip` | portable — unzip and run `NLCalcPro.exe`; includes everything it needs |
+| `NLCalcPro-win-x64-dotnet.zip` | portable, small — for PCs that already have the .NET 10 Desktop Runtime |
 
-Unzip to a folder of your choice (for example `%LOCALAPPDATA%\Programs\NLCalcPro`) and run `NLCalcPro.exe`.
-A setup wizard opens on the first start.
+The installer installs over an earlier version and keeps your settings and license.
+Windows may show "Windows protected your PC" for a new program: click **More info** → **Run anyway**.
 
 The free edition is a complete calculator with no time limit; the Pro edition is available on the website.
 
